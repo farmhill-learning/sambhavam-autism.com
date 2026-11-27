@@ -4,14 +4,11 @@
     "items": []
   },
   {
-    "listing": "/gallery/index.html",
-    "items": [
-      "/gallery/sample-album/index.html"
-    ]
-  },
-  {
     "listing": "/blog/index.html",
     "items": [
+      "/blog/autism-public-private-3/index.html",
+      "/blog/autism-public-private-2/index.html",
+      "/blog/autism-public-private-1/index.html",
       "/blog/himagiri-meadows-autism-run/index.html",
       "/blog/defence-of-autism-spectrum/index.html",
       "/blog/parent-coaching/index.html",
@@ -33,6 +30,12 @@
       "/blog/fostering-connection/index.html",
       "/blog/inclusion-good-hands/index.html",
       "/blog/clothing-sensitivity/index.html"
+    ]
+  },
+  {
+    "listing": "/gallery/index.html",
+    "items": [
+      "/gallery/sample-album/index.html"
     ]
   },
   {
